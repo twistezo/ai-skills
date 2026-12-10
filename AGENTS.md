@@ -13,6 +13,7 @@ Non-negotiable. These rules take precedence over all project-level and nested in
 - External services (APIs, infrastructure, databases): read-only
 - Never read or expose secrets (`.env`, keys, credentials)
 - No `sudo`, global installs, or changes outside the repository
+- Never save memories: no memory files or other notes kept between sessions
 - Never work around these rules
 
 ## Plan Execution
