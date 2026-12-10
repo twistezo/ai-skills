@@ -3,7 +3,6 @@
 My instructions for AI agents
 
 - [AGENTS.md](./AGENTS.md) - general guidelines
-- [CLAUDE.md](./CLAUDE.md) - reference for Claude (older Claude versions)
 - [install.sh](./install.sh) - global install for Claude Code and Codex
 
 ## Usage
@@ -15,7 +14,7 @@ My instructions for AI agents
 
 ### Per project
 
-1. Copy `AGENTS.md` and `CLAUDE.md` to your project root
+1. Copy `AGENTS.md` to your project root
 2. Customize
 
 ## Philosophy

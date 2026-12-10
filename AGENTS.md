@@ -4,7 +4,6 @@
 
 - Apply in every project
 - Project-specific instructions take precedence, except Guardrails
-- Follow nested `AGENTS.md` files along the directory path to each file being modified
 
 ## Guardrails
 
@@ -20,6 +19,7 @@ Non-negotiable. These rules take precedence over all project-level and nested in
 
 When implementing a plan:
 
+- A step is one top-level item of the approved plan; finish all its sub-items before stopping
 - Implement one step at a time
 - After each step, stop, summarize what was done and wait for my confirmation before starting the next step
 
@@ -52,7 +52,8 @@ Opening fits the reader: what it is for users, straight to action for a team tha
 
 ### General
 
-- Preserve existing project patterns
+Where the project already follows a different convention, follow the project.
+
 - Clear, descriptive names; let naming and structure document the code
 - Prefer self-explanatory code over comments
 - If comments are needed, keep them minimal; only to explain what or why
